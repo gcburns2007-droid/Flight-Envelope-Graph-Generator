@@ -1,4 +1,3 @@
-# Flight-Envelope-Graph-Generator
 # Read Me for Flight Envelope Graph Generator
 # Project Overview
 
